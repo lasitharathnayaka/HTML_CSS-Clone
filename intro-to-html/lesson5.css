@@ -1,0 +1,200 @@
+.tahoma_font{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight:bold;
+
+}
+
+.arial_1{
+  font-family:'arial';
+  font-weight:bold;
+  margin-bottom:0px;
+
+
+}
+
+.arial_2{
+  font-family:'arial';
+  color:red;
+  font-style:italic;
+  margin-top:5px;
+  
+
+}
+
+.verdana_1{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  font-weight:bold;
+  margin-bottom:0px;
+
+
+}
+
+.verdana_2{
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+   color:gray;
+   margin-top:3px;
+  
+
+}
+
+.verdana_3{
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  width:300px;
+}
+
+.verdana_btn{
+  color:white;
+  background-color:green;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:15px;
+  padding-right :15px;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+
+}
+.shopping_1{
+  font-family:'arial';
+  font-weight:bold;
+  text-align:center;
+  font-size:30px;
+
+
+}
+
+.shopping_2{
+  font-family:'arial';
+  margin-left:300px;
+
+}
+
+.shopping_3{
+  color:blue;
+  font-family:Arial, Helvetica, sans-serif;
+  margin-left:350px;
+
+
+}
+
+.five_e1{
+  color:orange;
+ margin-left:280px;
+ margin-bottom:0px
+
+}
+
+.five_e2{
+
+  font-weight:bold;
+  font-size:20px;
+  margin-left:250px;
+  margin-top:0px;
+  margin-bottom:0px;
+
+
+}
+
+.five_e3{
+
+  font-weight:bold;
+  font-size:30px;
+  margin-left:180px;
+  margin-top:0px;
+  margin-bottom:0px;
+
+
+}
+
+.five_e4{
+
+  margin-left:260px;
+  margin-top:5px;
+  
+}
+
+
+.five_btn{
+
+  margin-left:270px;
+  color:white;
+  background-color:blue;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:20px;
+  padding-right:20px;
+  border-radius:50px;
+  border:none;
+  cursor:pointer;
+
+}
+
+.five_f1{
+  font-size:20px;
+   margin-bottom:0px;
+
+
+
+
+}
+
+.five_f11{
+  font-size:10px;
+  color:gray;
+ 
+
+}
+
+.five_f2{
+  color:green;
+  margin-top:5px;
+  margin-bottom:0px;
+
+}
+
+.five_f3{
+  color:gray;
+  margin-top:5px;
+
+}
+
+.five_f21{
+
+  color:red;
+}
+
+.five_g1{
+  font-weight:bold;
+  margin-bottom:0px;
+
+}
+
+.five_g11{
+
+  color:gray;
+
+}
+
+.five_g2{
+  width:500px;
+ /* font-weight:bold;*/
+  margin-top:4px;
+  line-height:15px;
+
+  
+}
+
+.five_g3{
+
+
+ /* font-weight:bold;
+ */
+  
+
+}
+
+.five_g31{
+  color:blue;
+
+
+}

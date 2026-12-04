@@ -1,0 +1,87 @@
+.flex_1{
+  display:flex;
+  flex-direction:row;
+  height:50px;
+
+
+}
+
+.column_1{
+  background-color:lightpink;
+  width:100px;
+  align-items:center;
+  display:flex;
+  flex-direction:row;
+  justify-content:center;
+
+}
+
+.item_1{
+  color:white;
+  background-color:black;
+}
+
+
+.flex_2{
+  margin-top:30px;
+  display:flex;
+  flex-direction:row;
+  height:50px;
+}
+
+
+.row_2{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:space-between;
+}
+
+
+.flex_3{
+  height:250px;
+  width:450px;
+  border-color:lightgray;
+  border-style:solid;
+  box-shadow:3px 3px 10px rgba(0,0,0,0.15);
+  margin-top:20px;
+
+
+
+
+}
+
+.inbox_label_1{
+
+  color:rgb(212, 208, 208);
+}
+
+
+.cat{
+
+  margin-top:10px;
+  display:flex;
+  
+  
+ 
+}
+
+.cat_pic{
+
+  width:50px;
+  height:50px;
+  border-radius:25px;
+  border:none;
+
+
+}
+.flex_4{
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  align-items:center;
+  
+
+  
+ 
+}

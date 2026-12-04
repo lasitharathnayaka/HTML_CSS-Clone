@@ -1,0 +1,144 @@
+.uber_btn{
+  background-color:black;
+  color:white;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding: left 5px;
+  padding-right:5p;
+  cursor:pointer;
+  border:none;
+
+}
+
+.amazon_btn{
+
+  color:black;
+  background-color:rgb(255,216,20);
+  border-radius:50px;
+  padding-top:5px;
+  padding-bottom:5px;
+  padding-left:30px;
+  padding-right:30px;
+  margin-left:20px;
+  cursor:pointer;
+}
+
+
+.github_btn{
+  color:white;
+  background-color:rgb(46,164,79);
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  font-weight:bold;
+  border:none;
+  border-radius:4px;
+  margin-left:20px;
+  cursor:pointer;
+
+}
+
+.bootstrap_btn_1{
+  color:white;
+  background-color:rgb(121,82,179);
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  font-weight:bold;
+  border:none;
+  border-radius:4px;
+  cursor:pointer;
+  margin-left:20px;
+
+}
+
+.bootstrap_btn_2{
+  color:rgb(108,117,125);
+  background-color:white;
+  border-color:rgb(108,117,125);
+  border-radius:4px;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  margin-left:10px;
+  cursor:pointer;
+  border-style: solid;
+  vertical-align:middle;
+  font-weight:bold;
+
+}
+
+.linkdein_btn_1{
+  color:white;
+  background-color:rgb(10,102,194);
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:5px;
+  padding-right:5px;
+  border:none;
+  border-radius:50px;
+  font-weight:bold;
+  cursor:pointer;
+  margin-left:20px;
+
+  
+
+}
+
+
+.linkdein_btn_2{
+  color:rgb(10,102,194);
+  background-color:rgb(white);
+  border-color:rgb(10,102,194);
+  padding-top:10px;
+  padding-bottom:10px;
+  font-weight:bold;
+  cursor:pointer;
+  border-radius:50px;
+  border-style: solid;
+  padding-left:20px;
+  padding-right:20px;
+  margin-left:5px;
+
+
+}
+
+.page_title{
+  font-size:large;
+  font-weight:bold;
+}
+
+.stock_price{
+  color:rgb(0,118,0);
+  font-weight:bold;
+}
+
+.cart_btn{
+  color:black;
+  background-color:rgb(255,216,20);
+  padding-top:5px;
+  padding-bottom:5px;
+  padding-left:15px;
+  padding-right:15px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  
+
+}
+
+.buy_now_btn{
+  color:black;
+  background-color:rgb(255,164,28);
+  border:none;
+  border-radius:50px;
+  padding-top:5px;
+  padding-bottom:5px;
+  padding-left:15px;
+  padding-right:15px;
+  cursor:pointer;
+  margin-left:5px;
+}
