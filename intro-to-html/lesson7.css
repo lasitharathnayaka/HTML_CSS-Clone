@@ -1,0 +1,138 @@
+.cat_1{
+  width:200px;
+  border-radius:4px;
+
+}
+
+.cat_2{
+
+  width: 300px;
+  object-fit: cover;
+  object-position:center; /* now you will see vertical movement! */
+  display:block;
+
+
+  
+}
+
+.cat_3{
+  width:100px;
+  height:100px;
+  display:block;
+  border-radius:50px;
+  object-position:center;
+
+  margin-top:30px;
+}
+
+
+.txt_1{
+  border-color:gray;
+  padding-top:5px;
+  padding-bottom:5px;
+  padding-left:15px;
+  padding-right:5px;
+  border-radius:4px;
+  border-style: solid;
+  margin-top:20px;
+}
+
+
+.google_type{
+  width:400px;
+  display:block;
+  padding-top:6px;
+  padding-bottom:6px;
+  padding-left:6px;
+  border-radius:50px;
+  margin-top:10px;
+  border-color:gray;
+  border-style:solid;
+
+
+  
+}
+
+.email_txt{
+  margin-bottom:0px;
+}
+.linkdein_mail{
+  width:300px;
+  border-color:black;
+  border-radius:4px;
+  border-style:solid;
+  margin-bottom:0px;
+
+}
+
+.linkdein_txt{
+
+  color:gray;
+  margin-top:5px;
+
+
+}
+
+.linkdein_btn{
+  width:200px;
+  color:white;
+  background-color:blue;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:20px;
+  padding-right:20px;
+  border-radius:50px;
+  border:none;
+  cursor:pointer;
+  font-weight:bold;
+  display:block;
+}
+
+.cat_4{
+  width:50px;
+  height:50px;
+  border-radius:50px;
+  object-fit: cover;
+  object-position:center;
+  margin-top:50px;
+  vertical-align:middle;
+ 
+
+  
+
+
+
+}
+
+
+.cat_4_txt{
+
+  color:gray;
+  padding-top:5px;
+  padding-bottom:5px;
+  padding-left:5px;
+  padding-right:5px;
+  border-radius:50px;
+  border:none;
+  vertical-align:middle;; 
+  margin-left:5px;
+  margin-top:50px;
+
+
+
+}
+
+.tweet_btn{
+  color:white;
+  background-color:blue;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  border:none;
+  border-radius:50px;
+  cursor:pointer;
+  font-weight:bold;
+  vertical-align:middle;
+  margin-top:50px;
+}

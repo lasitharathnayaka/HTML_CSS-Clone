@@ -1,0 +1,87 @@
+.back_btn{
+
+  color:black;
+  background-color:(lightgrey);
+  border-color:black;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  border-style:solid;
+  cursor:pointer;
+  margin-right:5px;
+  margin-left:5px;
+
+}
+
+.stretch_btn{
+  color:white;
+  background-color:green;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:15px;
+  padding-right:15px;
+  cursor:pointer;
+  border:none;
+  display:block;
+  margin-top:20px;
+
+
+}
+
+.stretch_btn:hover{
+  padding-top:15px;
+  padding-bottom:15px;
+  padding-left:20px;
+  padding-right:20px;
+
+
+}
+
+.shadow_btn{
+  color:white;
+  background-color:green;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:15px;
+  padding-right :15px;
+  cursor:pointer;
+  border:none;
+  margin-top:20px;
+  display:block;
+
+}
+
+.shadow_btn:hover{
+  box-shadow:3px 3px 3px rgba(0,0,0,0.15);
+
+}
+
+.shadow_btn:active{
+  padding-top:13px;
+  padding-bottom:13px;
+  padding-left:16px;
+  padding-right:16px;
+
+}
+
+.one_btn{
+
+  color:white;
+  background-color:green;
+  padding-top:10px;
+  padding-bottom:10px;
+  padding-left:10px;
+  padding-right:10px;
+  cursor:pointer;
+  border:none;
+  margin-top:20px;
+  margin-right:5px;
+  
+
+}
+
+.one_btn:hover{
+  padding-left:15px;
+  padding-right:15px;
+}
